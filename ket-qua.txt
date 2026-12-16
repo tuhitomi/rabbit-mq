@@ -1,0 +1,69 @@
+Câu 1  |  RabbitMQ 4.4.2
+cau1-ff1c098d.Email  consumers=1  ready=0
+cau1-ff1c098d.HocPhi  consumers=1  ready=0
+cau1-ff1c098d.ThoiKhoaBieu  consumers=1  ready=0
+Đã gửi SV001 KTPM 3 TC  id=00249072
+Email  00249072  KTPM  Đã gửi email cho SV001
+ThoiKhoaBieu  00249072  KTPM  SV001  [KTPM]
+HocPhi  00249072  KTPM  SV001  +3 TC  Tổng 1.500.000 đ
+
+Câu 2  |  RabbitMQ 4.4.2
+cau2-7b9f6016.chung  consumers=3  ready=0
+Đã gửi SV001 KTPM 3 TC  id=9e0ce72b
+Email  9e0ce72b  KTPM  Đã gửi email cho SV001
+Đã gửi SV001 CSDL 3 TC  id=f7f612a5
+ThoiKhoaBieu  f7f612a5  CSDL  SV001  [CSDL]
+Đã gửi SV001 MMT 3 TC  id=6f1f8764
+HocPhi  6f1f8764  MMT  SV001  +3 TC  Tổng 1.500.000 đ
+cau2-7b9f6016.chung  consumers=3  ready=0
+
+Câu 3  |  RabbitMQ 4.4.2
+cau3-a64ad320.HocPhi  consumers=0  ready=0
+Đã gửi SV001 KTPM 3 TC  id=74ea3598
+Email  74ea3598  KTPM  Đã gửi email cho SV001
+ThoiKhoaBieu  74ea3598  KTPM  SV001  [KTPM]
+Đã gửi SV001 CSDL 3 TC  id=64cfe463
+Email  64cfe463  CSDL  Đã gửi email cho SV001
+ThoiKhoaBieu  64cfe463  CSDL  SV001  [KTPM, CSDL]
+Đã gửi SV001 MMT 3 TC  id=746a9e12
+Email  746a9e12  MMT  Đã gửi email cho SV001
+ThoiKhoaBieu  746a9e12  MMT  SV001  [KTPM, CSDL, MMT]
+Đã gửi SV001 HDH 3 TC  id=e3d48780
+Email  e3d48780  HDH  Đã gửi email cho SV001
+ThoiKhoaBieu  e3d48780  HDH  SV001  [KTPM, CSDL, MMT, HDH]
+Đã gửi SV001 OOP 3 TC  id=8389361d
+ThoiKhoaBieu  8389361d  OOP  SV001  [KTPM, CSDL, MMT, HDH, OOP]
+Email  8389361d  OOP  Đã gửi email cho SV001
+cau3-a64ad320.HocPhi  consumers=0  ready=5
+HocPhi  74ea3598  KTPM  SV001  +3 TC  Tổng 1.500.000 đ
+HocPhi  64cfe463  CSDL  SV001  +3 TC  Tổng 3.000.000 đ
+HocPhi  746a9e12  MMT  SV001  +3 TC  Tổng 4.500.000 đ
+HocPhi  e3d48780  HDH  SV001  +3 TC  Tổng 6.000.000 đ
+HocPhi  8389361d  OOP  SV001  +3 TC  Tổng 7.500.000 đ
+cau3-a64ad320.HocPhi  consumers=1  ready=0
+
+Câu 4  |  RabbitMQ 4.4.2
+cau4-be4e0528.ThongKe  consumers=1  ready=0
+Đã gửi SV001 KTPM 3 TC  id=ea2d6a7c
+Email  ea2d6a7c  KTPM  Đã gửi email cho SV001
+ThoiKhoaBieu  ea2d6a7c  KTPM  SV001  [KTPM]
+ThongKe  ea2d6a7c  KTPM  SV001  Sĩ số 1
+HocPhi  ea2d6a7c  KTPM  SV001  +3 TC  Tổng 1.500.000 đ
+Đã gửi SV002 KTPM 3 TC  id=f44b401b
+Email  f44b401b  KTPM  Đã gửi email cho SV002
+HocPhi  f44b401b  KTPM  SV002  +3 TC  Tổng 1.500.000 đ
+ThoiKhoaBieu  f44b401b  KTPM  SV002  [KTPM]
+ThongKe  f44b401b  KTPM  SV002  Sĩ số 2
+Đã gửi SV001 CSDL 3 TC  id=8fc8c8aa
+Email  8fc8c8aa  CSDL  Đã gửi email cho SV001
+ThongKe  8fc8c8aa  CSDL  SV001  Sĩ số 1
+HocPhi  8fc8c8aa  CSDL  SV001  +3 TC  Tổng 3.000.000 đ
+ThoiKhoaBieu  8fc8c8aa  CSDL  SV001  [KTPM, CSDL]
+
+Câu 5  |  RabbitMQ 4.4.2
+Đã gửi SV001 KTPM 3 TC  id=7c8934e2
+HocPhi  7c8934e2  KTPM  SV001  +3 TC  Tổng 1.500.000 đ
+cau5-669acba5.HocPhi  consumers=0  ready=0
+cau5-669acba5.HocPhi  consumers=1  ready=0
+Gửi lại SV001 KTPM 3 TC  id=7c8934e2
+HocPhi  7c8934e2  KTPM  SV001  ID trùng, bỏ qua  Tổng 1.500.000 đ
